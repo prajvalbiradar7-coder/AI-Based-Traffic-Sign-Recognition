@@ -4,3 +4,10 @@ numpy
 pillow
 opencv-python-headless
 av
+tensorflow
+streamlit
+numpy
+pillow
+opencv-python-headless
+av
+streamlit-webrtc
