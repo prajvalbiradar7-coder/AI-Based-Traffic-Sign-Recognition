@@ -271,7 +271,13 @@ try:
 
     number_of_classes = int(model.output_shape[-1])
     class_names = get_class_names(number_of_classes)
-
+    
+if len(class_names) != number_of_classes:
+    st.error(
+        f"Class mismatch! Model expects {number_of_classes} "
+        f"classes, but found {len(class_names)}."
+    )
+    st.stop()
 except Exception as error:
     st.error(f"Unable to load AI model: {error}")
     st.stop()
