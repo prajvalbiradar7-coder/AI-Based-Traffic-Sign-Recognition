@@ -3,3 +3,4 @@ streamlit
 numpy
 pillow
 opencv-python
+av
