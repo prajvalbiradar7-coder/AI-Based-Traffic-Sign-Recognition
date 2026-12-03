@@ -2,5 +2,5 @@ tensorflow
 streamlit
 numpy
 pillow
-opencv-python
+opencv-python-headless
 av
